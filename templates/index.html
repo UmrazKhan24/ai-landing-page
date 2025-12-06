@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Innovation Hub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">AI Hub</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About AI</a></li>
+                <li><a href="#applications">Applications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to the Future of Artificial Intelligence</h1>
+            <p>Exploring the boundaries of machine intelligence and its impact on our world</p>
+            <a href="#about" class="cta-button">Learn More</a>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <h2>What is Artificial Intelligence?</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Artificial Intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think like humans and mimic their actions. The term may also be applied to any machine that exhibits traits associated with a human mind such as learning and problem-solving.</p>
+                <p>Modern AI technologies include machine learning, natural language processing, computer vision, and robotics, which are transforming industries from healthcare to finance.</p>
+            </div>
+            <div class="about-image">
+                <img src="{{ url_for('static', filename='images/ai-banner.jpg') }}" alt="AI Technology">
+            </div>
+        </div>
+    </section>
+
+    <section id="applications" class="applications">
+        <h2>AI Applications</h2>
+        <div class="app-grid">
+            <div class="app-card">
+                <h3>Healthcare</h3>
+                <p>AI is revolutionizing healthcare with predictive analytics, medical imaging analysis, and personalized treatment plans.</p>
+            </div>
+            <div class="app-card">
+                <h3>Finance</h3>
+                <p>From fraud detection to algorithmic trading, AI is transforming the financial industry.</p>
+            </div>
+            <div class="app-card">
+                <h3>Autonomous Vehicles</h3>
+                <p>Self-driving cars use AI to perceive their environment and make driving decisions.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>© 2025 AI Innovation Hub. All rights reserved.</p>
+        <p>Contact us at: info@ai-hub.example.com</p>
+    </footer>
+</body>
+</html>
